@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Быки и коровы", "Быки и коровы\Быки и коровы.pyproj", "{EFE76B0D-B82F-4D7B-A141-EAA0E962BEBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFE76B0D-B82F-4D7B-A141-EAA0E962BEBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFE76B0D-B82F-4D7B-A141-EAA0E962BEBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F9A0B3E-B3BF-407C-B726-F71CF68181DA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.AssemblyInfo.cs
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.sourcelink.json
+C:\Users\Okun\source\repos\3E1\3E1\bin\Debug\net8.0\3E1.exe
+C:\Users\Okun\source\repos\3E1\3E1\bin\Debug\net8.0\3E1.deps.json
+C:\Users\Okun\source\repos\3E1\3E1\bin\Debug\net8.0\3E1.runtimeconfig.json
+C:\Users\Okun\source\repos\3E1\3E1\bin\Debug\net8.0\3E1.dll
+C:\Users\Okun\source\repos\3E1\3E1\bin\Debug\net8.0\3E1.pdb
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.dll
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\refint\3E1.dll
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.pdb
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\3E1.genruntimeconfig.cache
+C:\Users\Okun\source\repos\3E1\3E1\obj\Debug\net8.0\ref\3E1.dll

@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\bin\Debug\net8.0\IComparer_howToUse.exe
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\bin\Debug\net8.0\IComparer_howToUse.deps.json
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\bin\Debug\net8.0\IComparer_howToUse.runtimeconfig.json
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\bin\Debug\net8.0\IComparer_howToUse.dll
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\bin\Debug\net8.0\IComparer_howToUse.pdb
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.AssemblyInfo.cs
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.sourcelink.json
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.dll
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\refint\IComparer_howToUse.dll
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.pdb
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\IComparer_howToUse.genruntimeconfig.cache
+C:\Users\Okun\source\repos\IComparer_howToUse\IComparer_howToUse\obj\Debug\net8.0\ref\IComparer_howToUse.dll

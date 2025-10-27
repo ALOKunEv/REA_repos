@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Okun\\source\\repos\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E51488FB-6351-408E-BF69-ED2E10502D28}|\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.vcxproj|C:\\Users\\Okun\\source\\repos\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E51488FB-6351-408E-BF69-ED2E10502D28}|\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.vcxproj|solutionrelative:\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp",
+              "RelativeDocumentMoniker": "\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp",
+              "RelativeToolTip": "\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B\\\u041B\u0430\u0431\u0438\u0440\u0438\u043D\u0442\u044B.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-09T06:36:54.479Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

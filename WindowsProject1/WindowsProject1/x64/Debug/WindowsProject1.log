@@ -1,0 +1,13 @@
+﻿  WindowsProject1.cpp
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(171,36): warning C4244: +=: преобразование "double" в "LONG", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(172,40): warning C4244: -=: преобразование "double" в "LONG", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(174,36): warning C4244: +=: преобразование "double" в "LONG", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(179,92): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(179,73): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(179,54): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(179,35): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(182,92): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(182,73): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(182,54): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+C:\Users\Okun\source\repos\WindowsProject1\WindowsProject1\WindowsProject1.cpp(182,35): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+  WindowsProject1.vcxproj -> C:\Users\Okun\source\repos\WindowsProject1\x64\Debug\WindowsProject1.exe

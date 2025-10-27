@@ -1,0 +1,4 @@
+﻿  Рюкзак.cpp
+C:\Users\Okun\source\repos\Рюкзак\Рюкзак\Рюкзак.cpp(18,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Okun\source\repos\Рюкзак\Рюкзак\Рюкзак.cpp(95,49): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Рюкзак.vcxproj -> C:\Users\Okun\source\repos\Рюкзак\x64\Debug\Рюкзак.exe

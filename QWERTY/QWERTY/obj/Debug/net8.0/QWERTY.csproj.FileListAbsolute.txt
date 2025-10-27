@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\QWERTY\QWERTY\bin\Debug\net8.0\QWERTY.exe
+C:\Users\Okun\source\repos\QWERTY\QWERTY\bin\Debug\net8.0\QWERTY.deps.json
+C:\Users\Okun\source\repos\QWERTY\QWERTY\bin\Debug\net8.0\QWERTY.runtimeconfig.json
+C:\Users\Okun\source\repos\QWERTY\QWERTY\bin\Debug\net8.0\QWERTY.dll
+C:\Users\Okun\source\repos\QWERTY\QWERTY\bin\Debug\net8.0\QWERTY.pdb
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.AssemblyInfo.cs
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.sourcelink.json
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.dll
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\refint\QWERTY.dll
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.pdb
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\QWERTY.genruntimeconfig.cache
+C:\Users\Okun\source\repos\QWERTY\QWERTY\obj\Debug\net8.0\ref\QWERTY.dll

@@ -1,0 +1,4 @@
+﻿  Сортировки.cpp
+C:\Users\Okun\source\repos\Сортировки\Сортировки\Сортировки.cpp(17,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Okun\source\repos\Сортировки\Сортировки\Сортировки.cpp(58,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Сортировки.vcxproj -> C:\Users\Okun\source\repos\Сортировки\x64\Debug\Сортировки.exe

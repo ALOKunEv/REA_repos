@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.AssemblyInfo.cs
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.sourcelink.json
+C:\Users\Okun\source\repos\drewsha\drewsha\bin\Debug\net8.0\drewsha.exe
+C:\Users\Okun\source\repos\drewsha\drewsha\bin\Debug\net8.0\drewsha.deps.json
+C:\Users\Okun\source\repos\drewsha\drewsha\bin\Debug\net8.0\drewsha.runtimeconfig.json
+C:\Users\Okun\source\repos\drewsha\drewsha\bin\Debug\net8.0\drewsha.dll
+C:\Users\Okun\source\repos\drewsha\drewsha\bin\Debug\net8.0\drewsha.pdb
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.dll
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\refint\drewsha.dll
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.pdb
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\drewsha.genruntimeconfig.cache
+C:\Users\Okun\source\repos\drewsha\drewsha\obj\Debug\net8.0\ref\drewsha.dll

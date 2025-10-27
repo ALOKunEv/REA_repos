@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Okun\\source\\repos\\Example\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2B25CC-5DC7-446A-A449-6672F4684543}|Example\\Example.vcxproj|C:\\Users\\Okun\\source\\repos\\Example\\Example\\Example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4B2B25CC-5DC7-446A-A449-6672F4684543}|Example\\Example.vcxproj|solutionrelative:Example\\Example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Example.cpp",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\Example\\Example\\Example.cpp",
+              "RelativeDocumentMoniker": "Example\\Example.cpp",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\Example\\Example\\Example.cpp",
+              "RelativeToolTip": "Example\\Example.cpp",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-20T15:30:05.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

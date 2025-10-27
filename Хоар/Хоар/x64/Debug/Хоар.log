@@ -1,0 +1,3 @@
+﻿  Хоар.cpp
+C:\Users\Okun\source\repos\Хоар\Хоар\Хоар.cpp(42,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Хоар.vcxproj -> C:\Users\Okun\source\repos\Хоар\x64\Debug\Хоар.exe

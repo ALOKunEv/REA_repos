@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Okun\\source\\repos\\graphs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5D03B0-1C37-46F3-8BD7-76F7D0634ED3}|graph1\\graph1.vcxproj|C:\\Users\\Okun\\source\\repos\\graphs\\graph1\\graph1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD5D03B0-1C37-46F3-8BD7-76F7D0634ED3}|graph1\\graph1.vcxproj|solutionrelative:graph1\\graph1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3852B68-279B-4C06-8BC2-7743A1C47FA6}|graphs\\graphs.vcxproj|C:\\Users\\Okun\\source\\repos\\graphs\\graphs\\graphs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E3852B68-279B-4C06-8BC2-7743A1C47FA6}|graphs\\graphs.vcxproj|solutionrelative:graphs\\graphs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "graph1.cpp",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\graphs\\graph1\\graph1.cpp",
+              "RelativeDocumentMoniker": "graph1\\graph1.cpp",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\graphs\\graph1\\graph1.cpp",
+              "RelativeToolTip": "graph1\\graph1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-16T08:48:02.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "graphs.cpp",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\graphs\\graphs\\graphs.cpp",
+              "RelativeDocumentMoniker": "graphs\\graphs.cpp",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\graphs\\graphs\\graphs.cpp*",
+              "RelativeToolTip": "graphs\\graphs.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-16T08:40:42.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

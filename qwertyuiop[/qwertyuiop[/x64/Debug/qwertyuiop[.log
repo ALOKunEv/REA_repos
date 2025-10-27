@@ -1,0 +1,12 @@
+﻿  qwertyuiop[.cpp
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(85,18): error C2653: chrono: не является именем класса или пространства имен
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(85,49): error C3861: now: идентификатор не найден
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(88,16): error C2653: chrono: не является именем класса или пространства имен
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(88,47): error C3861: now: идентификатор не найден
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(89,21): error C2653: chrono: не является именем класса или пространства имен
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(89,29): error C2065: duration_cast: необъявленный идентификатор
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(89,43): error C2653: chrono: не является именем класса или пространства имен
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(89,51): error C2065: microseconds: необъявленный идентификатор
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(90,5): error C2065: cout: необъявленный идентификатор
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(90,52): error C3536: duration: не может использоваться до инициализации
+C:\Users\Okun\source\repos\qwertyuiop[\qwertyuiop[\qwertyuiop[.cpp(90,85): error C2065: endl: необъявленный идентификатор

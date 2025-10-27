@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\EX2t2\EX2t2\bin\Debug\net8.0\EX2t2.exe
+C:\Users\Okun\source\repos\EX2t2\EX2t2\bin\Debug\net8.0\EX2t2.deps.json
+C:\Users\Okun\source\repos\EX2t2\EX2t2\bin\Debug\net8.0\EX2t2.runtimeconfig.json
+C:\Users\Okun\source\repos\EX2t2\EX2t2\bin\Debug\net8.0\EX2t2.dll
+C:\Users\Okun\source\repos\EX2t2\EX2t2\bin\Debug\net8.0\EX2t2.pdb
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.AssemblyInfo.cs
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.sourcelink.json
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.dll
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\refint\EX2t2.dll
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.pdb
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\EX2t2.genruntimeconfig.cache
+C:\Users\Okun\source\repos\EX2t2\EX2t2\obj\Debug\net8.0\ref\EX2t2.dll

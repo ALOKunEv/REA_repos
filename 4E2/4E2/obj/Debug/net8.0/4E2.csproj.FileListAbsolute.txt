@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\4E2\4E2\bin\Debug\net8.0\4E2.exe
+C:\Users\Okun\source\repos\4E2\4E2\bin\Debug\net8.0\4E2.deps.json
+C:\Users\Okun\source\repos\4E2\4E2\bin\Debug\net8.0\4E2.runtimeconfig.json
+C:\Users\Okun\source\repos\4E2\4E2\bin\Debug\net8.0\4E2.dll
+C:\Users\Okun\source\repos\4E2\4E2\bin\Debug\net8.0\4E2.pdb
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.AssemblyInfo.cs
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.sourcelink.json
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.dll
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\refint\4E2.dll
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.pdb
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\4E2.genruntimeconfig.cache
+C:\Users\Okun\source\repos\4E2\4E2\obj\Debug\net8.0\ref\4E2.dll

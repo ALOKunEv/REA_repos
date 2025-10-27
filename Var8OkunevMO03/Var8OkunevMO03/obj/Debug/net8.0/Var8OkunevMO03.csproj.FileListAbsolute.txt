@@ -1,0 +1,15 @@
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\bin\Debug\net8.0\Var8OkunevMO03.exe
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\bin\Debug\net8.0\Var8OkunevMO03.deps.json
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\bin\Debug\net8.0\Var8OkunevMO03.runtimeconfig.json
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\bin\Debug\net8.0\Var8OkunevMO03.dll
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\bin\Debug\net8.0\Var8OkunevMO03.pdb
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.AssemblyInfoInputs.cache
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.AssemblyInfo.cs
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.csproj.CoreCompileInputs.cache
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.sourcelink.json
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.dll
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\refint\Var8OkunevMO03.dll
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.pdb
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\Var8OkunevMO03.genruntimeconfig.cache
+C:\Users\Okun\source\repos\Var8OkunevMO03\Var8OkunevMO03\obj\Debug\net8.0\ref\Var8OkunevMO03.dll

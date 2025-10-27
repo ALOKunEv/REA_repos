@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Okun\\source\\repos\\ConsoleApp_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B13C5AB4-046B-4BF9-87FD-5C9D59D1A7B6}|ConsoleApp_1\\ConsoleApp_1.csproj|c:\\users\\okun\\source\\repos\\consoleapp_1\\consoleapp_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13C5AB4-046B-4BF9-87FD-5C9D59D1A7B6}|ConsoleApp_1\\ConsoleApp_1.csproj|solutionrelative:consoleapp_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\ConsoleApp_1\\ConsoleApp_1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp_1\\Program.cs",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\ConsoleApp_1\\ConsoleApp_1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp_1\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wGcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:59:26.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

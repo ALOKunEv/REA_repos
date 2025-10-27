@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Okun\\source\\repos\\ClassLinkedList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D4AFC5-A56B-46D4-AB21-CBC6431A3F0A}|ClassLinkedList\\ClassLinkedList.vcxproj|C:\\Users\\Okun\\source\\repos\\ClassLinkedList\\ClassLinkedList\\ClassLinkedList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E6D4AFC5-A56B-46D4-AB21-CBC6431A3F0A}|ClassLinkedList\\ClassLinkedList.vcxproj|solutionrelative:ClassLinkedList\\ClassLinkedList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassLinkedList.cpp",
+              "DocumentMoniker": "C:\\Users\\Okun\\source\\repos\\ClassLinkedList\\ClassLinkedList\\ClassLinkedList.cpp",
+              "RelativeDocumentMoniker": "ClassLinkedList\\ClassLinkedList.cpp",
+              "ToolTip": "C:\\Users\\Okun\\source\\repos\\ClassLinkedList\\ClassLinkedList\\ClassLinkedList.cpp*",
+              "RelativeToolTip": "ClassLinkedList\\ClassLinkedList.cpp*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwDwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-03T10:54:03.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
